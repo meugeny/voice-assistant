@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voice Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Голосовой ассистент</h1>
+
+    <div class="gif-wrap">
+      <img id="talkingGif" src="/static/talking.gif" alt="talking" class="gif stopped">
+    </div>
+
+    <div class="controls">
+      <button id="recBtn" class="record">● Запись</button>
+      <button id="clearBtn" class="muted">Очистить</button>
+    </div>
+
+    <section class="status">
+      <div><strong>Распознано:</strong> <span id="userText">—</span></div>
+      <div><strong>Ответ:</strong> <span id="botText">—</span></div>
+    </section>
+
+    <audio id="player" controls></audio>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

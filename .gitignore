@@ -1,0 +1,32 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+
+# Node/Frontend
+node_modules/
+dist/
+build/
+.cache/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data & media
+data/
+*.wav
+
+# Env & secrets (если есть)
+.env
+.env.*
+EOF
